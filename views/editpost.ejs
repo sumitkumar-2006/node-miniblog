@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/editpage.css">
+    <title>Edit Post</title>
+</head>
+<body class="edit-body-wrapper">
+    <h2>Edit Post</h2>
+    <form class="edit-card-form" action="/posts/<%= _id%>/edit" method="POST">
+    <input type="text" name="editTitle" value="<%= title %>">
+    <br><br>
+    <textarea name="editContent" placeholder="Write your post..."><%= content %></textarea>
+    <br><br>
+    <button type="submit">Post</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,77 @@
+.edit-body-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    background-color: #f8fafc;
+    color: #1e293b;
+    padding: 1rem;
+}
+
+.edit-card-form {
+    width: 100%;
+    max-width: 500px; 
+    background: #ffffff;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.edit-card-form h2 {
+    font-size: 1.8rem;
+    color: #4f46e5;
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.edit-card-form label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 1rem 0 0.4rem;
+}
+
+.edit-card-form label:first-of-type {
+    margin-top: 0;
+}
+
+.edit-card-form input,
+.edit-card-form textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.edit-card-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.edit-card-form input:focus,
+.edit-card-form textarea:focus {
+    border-color: #4f46e5;
+}
+
+.edit-card-form button {
+    width: 100%;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 1.75rem;
+}
+
+.edit-card-form button:hover {
+    background-color: #4338ca;
+}

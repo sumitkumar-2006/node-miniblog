@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>my blog</title>
+</head>
+<body>
+    
+    <h1>My Blog</h1>
+    <hr>
+    
+    <h2>Create New Post</h2>
+    <form action="/posts" method="POST">
+    <input type="text" name="title" placeholder="Post title">
+    <br><br>
+    <textarea name="content" placeholder="Write your post..."></textarea>
+    <br><br>
+    <button type="submit">Create Post</button>
+    </form>
+    
+    <h2>All Posts</h2>
+    <hr>
+    <% posts.forEach(post => { %>
+    <div>
+        <h3><%= post.title %></h3>
+        <p><%= post.content %></p>
+        
+        <div class="blog-meta">
+            <span class="author-name">By: <strong><%= post.author.name %></strong></span>
+            <span class="author-email">Email: <a href="mailto:<%= post.author.email %>"><%= post.author.email %></a></span>
+        </div>
+
+        <div class="action-container">
+            <a href="/posts/<%= post._id %>/edit">Edit</a>
+            <form action="/posts/<%= post._id %>?_method=DELETE" method="POST">
+                <button>Delete</button>
+            </form>
+        </div>
+
+    </div>
+    <hr>
+<% }) %>
+</body>
+</html>

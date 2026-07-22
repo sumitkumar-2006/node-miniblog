@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/signup.css">
+    <title>signup</title>
+</head>
+<body>
+    <h1>Create Account</h1>
+    <form action="/signup" method="POST">
+        <label>Enter Name</label>
+        <input type="text" name="name" placeholder="name">
+        <label>Enter Email</label>
+        <input type="email" name="email" placeholder="example@gmail.com">
+        <label>Enter Password</label>
+        <input type="password" name="password" placeholder="password">
+        <button type="submit">sign up</button>
+        <p class="form-footer">Already have an account? <a href="/login">Login</a></p>
+    </form>
+</body>
+</html>
